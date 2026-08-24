@@ -1,4 +1,4 @@
-# Task 3: AI Website Generation 🤖🌐
+#  AI Website Generation 🤖🌐
 
 ## 📌 Project Overview
 This repository contains the deliverables for ** AI Website Generation** completed as part of the internship program at **InAmigos Foundation**.
@@ -41,7 +41,7 @@ The goal of this task is to explore AI-powered web development tools and build a
 
 ---
 
-## 🔗 Submission Details & Links
+## 🔗 Submission Details 
 - **Organization:** InAmigos Foundation
 - **Task:**  AI Website Generation
 
